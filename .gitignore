@@ -1,3 +1,10 @@
+*~
+\#*
+\#.*
+*.swp
+ovmf_vars_dump
+ovmf_vars_set
+
 # Prerequisites
 *.d
 
